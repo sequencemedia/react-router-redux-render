@@ -48,7 +48,7 @@
     "@babel/register": "7.29.7",
     "@eslint-react/eslint-plugin": "5.30.2",
     "@sequencemedia/eslint-config-standard": "0.4.19",
-    "@sequencemedia/eslint-config-typescript": "0.2.40",
+    "@sequencemedia/eslint-config-typescript": "0.2.41",
     "@sequencemedia/sinon-chai": "^0.0.268",
     "@types/babel__register": "^7.17.3",
     "@types/debug": "^4.1.13",
